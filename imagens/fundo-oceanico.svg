@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Expansão do fundo oceânico</title><desc id="d">Corte de uma dorsal oceânica, com crosta mais jovem no centro, mais antiga nos lados e faixas magnéticas simétricas.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9"><defs><clipPath id="c"><path d="M60 330H400L460 300H540L600 330H940V400H60Z"/></clipPath><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd882"/><stop offset="1" stop-color="#e67745"/></linearGradient></defs>
+<text x="50" y="62" font-size="27">Como nasce o fundo do oceano</text>
+<rect x="60" y="100" width="880" height="230" fill="#1d5560" opacity=".55"/>
+<rect x="60" y="400" width="880" height="110" fill="#bf6748"/>
+<path d="M440 400L470 300H530L560 400Z" fill="url(#m)"/>
+<g clip-path="url(#c)"><rect x="60" y="290" width="880" height="120" fill="#7ea89a"/>
+<g fill="#e3b87a"><rect x="460" y="290" width="80" height="120"/><rect x="380" y="290" width="30" height="120"/><rect x="590" y="290" width="30" height="120"/><rect x="290" y="290" width="45" height="120"/><rect x="665" y="290" width="45" height="120"/><rect x="180" y="290" width="55" height="120"/><rect x="765" y="290" width="55" height="120"/><rect x="60" y="290" width="70" height="120"/><rect x="870" y="290" width="70" height="120"/></g></g>
+<g fill="none" stroke="#fff0b6" stroke-width="4" stroke-linecap="round"><path d="M430 220H300"/><path d="M570 220H700"/></g><g fill="#fff0b6"><path d="M290 220l16-9v18z"/><path d="M710 220l-16-9v18z"/></g>
+<path d="M500 395V352" stroke="#fff0b6" stroke-width="3" stroke-dasharray="6 7"/><path d="M500 332l-8 16h16z" fill="#fff0b6"/>
+<g font-size="20"><text x="500" y="270" text-anchor="middle">Dorsal</text></g>
+<g font-size="17" fill="#ffe6cb" text-anchor="middle"><text x="500" y="445">magma sobe do manto</text><text x="500" y="468">e forma nova crosta</text><text x="215" y="205">as placas se afastam</text><text x="785" y="205">as placas se afastam</text></g>
+<g font-size="18" text-anchor="middle" fill="#fff0b6"><text x="500" y="545" fill="#ffd882">crosta mais jovem</text><text x="120" y="545">crosta mais antiga</text><text x="880" y="545">crosta mais antiga</text></g>
+<g font-size="15" fill="#c5ded5"><rect x="60" y="570" width="14" height="14" fill="#e3b87a"/><text x="82" y="582">polaridade magnética normal</text><rect x="340" y="570" width="14" height="14" fill="#7ea89a"/><text x="362" y="582">polaridade invertida</text><text x="540" y="582">faixas simétricas dos dois lados · FORA DE ESCALA</text></g></g></svg>

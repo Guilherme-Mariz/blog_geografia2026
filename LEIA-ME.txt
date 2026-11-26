@@ -1,0 +1,30 @@
+BLOGGEOGRAFIA
+Geografia e atualidades para o Ensino Médio
+
+COMO ABRIR
+1. Extraia toda a pasta do ZIP.
+2. Abra index.html em qualquer navegador (Chrome, Edge, Firefox...).
+3. Mantenha os arquivos HTML, estilo.css, blog.js e a pasta imagens juntos.
+O blog funciona offline. Não tem login, cookies, rastreadores nem coleta de dados.
+
+POSTAGENS (cada uma com texto, imagens, resumo "Para fixar" e 3 questões com gabarito comentado)
+1. camadas-da-terra.html      - Uma viagem ao centro da Terra
+2. placas-tectonicas.html     - Os continentes não estão parados (deriva continental e tectônica de placas)
+3. limites-de-placas.html     - Onde as placas se encontram (limites, relevo, Círculo de Fogo)
+4. terremotos.html            - Por que a Terra treme?
+5. revolucao-industrial.html  - Da oficina à fábrica (Revolução Industrial)
+6. primavera-arabe.html       - Primavera Árabe: quando as ruas pediram mudança
+
+GABARITO DAS 18 QUESTÕES
+Postagem 1: 1-C (UEMA 2025) | 2-A (UECE 2007) | 3-D (CEFET-MG 2013)
+Postagem 2: 1-C (UDESC 2012) | 2-A (PUCPR 2005) | 3-E (IFPR 2016)
+Postagem 3: 1-D (UEMG 2011) | 2-B (UESC 2011) | 3-C (ENEM 2023, q. 53)
+Postagem 4: 1-B (PUC-Rio 2011) | 2-E (Fatec 2007) | 3-A (ENEM 2012)
+Postagem 5: 1-D (ENEM 2019, q. 54) | 2-B (ENEM 2010, q. 10) | 3-C (ENEM 2010, q. 40)
+Postagem 6: 1-A (FEPESE) | 2-C (ENEM 2011, q. 1) | 3-E (UNIOESTE)
+
+SOBRE AS QUESTÕES
+Enunciados e alternativas foram reformulados e as alternativas foram reordenadas, então as letras acima valem para este blog e podem diferir das provas originais. Cada questão traz o link da fonte; algumas estão reproduzidas em listas de exercícios (Secretaria de Educação de Goiás, Manual do Enem, Projeto Agatha). Confira com a prova original antes de citar.
+
+IMAGENS
+Treze ilustrações vetoriais (SVG) incluídas localmente. São representações esquemáticas, sem escala.

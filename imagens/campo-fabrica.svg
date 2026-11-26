@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Do campo à fábrica</title><desc id="d">Cadeia de processos: cercamentos, êxodo rural, cidades fabris e nova sociedade de burguesia e operariado, com as reações dos trabalhadores.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9">
+<text x="40" y="58" font-size="27">Do campo à fábrica</text>
+<rect x="40" y="120" width="190" height="240" rx="8" fill="#173b41"/><rect x="40" y="120" width="190" height="8" rx="4" fill="#85b4a5"/>
+<text x="56" y="168" font-size="21">Cercamentos</text>
+<text x="56" y="205" font-size="16" fill="#c5ded5">terras comunais</text>
+<text x="56" y="233" font-size="16" fill="#c5ded5">viram propriedade</text>
+<text x="56" y="261" font-size="16" fill="#c5ded5">privada, para</text>
+<text x="56" y="289" font-size="16" fill="#c5ded5">pasto e lã</text>
+<path d="M236 240H268" stroke="#f7f3e9" stroke-width="3"/><path d="M281 240l-11-7v14z" fill="#f7f3e9"/>
+<rect x="285" y="120" width="190" height="240" rx="8" fill="#173b41"/><rect x="285" y="120" width="190" height="8" rx="4" fill="#e3b87a"/>
+<text x="301" y="168" font-size="21">Êxodo rural</text>
+<text x="301" y="205" font-size="16" fill="#c5ded5">camponeses sem</text>
+<text x="301" y="233" font-size="16" fill="#c5ded5">terra migram para</text>
+<text x="301" y="261" font-size="16" fill="#c5ded5">as cidades em busca</text>
+<text x="301" y="289" font-size="16" fill="#c5ded5">de trabalho</text>
+<path d="M481 240H513" stroke="#f7f3e9" stroke-width="3"/><path d="M526 240l-11-7v14z" fill="#f7f3e9"/>
+<rect x="530" y="120" width="190" height="240" rx="8" fill="#173b41"/><rect x="530" y="120" width="190" height="8" rx="4" fill="#ef9b61"/>
+<text x="546" y="168" font-size="21">Cidades fabris</text>
+<text x="546" y="205" font-size="16" fill="#c5ded5">Manchester,</text>
+<text x="546" y="233" font-size="16" fill="#c5ded5">Liverpool e outras</text>
+<text x="546" y="261" font-size="16" fill="#c5ded5">crescem depressa,</text>
+<text x="546" y="289" font-size="16" fill="#c5ded5">com moradia precária</text>
+<path d="M726 240H758" stroke="#f7f3e9" stroke-width="3"/><path d="M771 240l-11-7v14z" fill="#f7f3e9"/>
+<rect x="775" y="120" width="190" height="240" rx="8" fill="#173b41"/><rect x="775" y="120" width="190" height="8" rx="4" fill="#acd0c6"/>
+<text x="791" y="168" font-size="21">Nova sociedade</text>
+<text x="791" y="205" font-size="16" fill="#c5ded5">burguesia industrial</text>
+<text x="791" y="233" font-size="16" fill="#c5ded5">e operariado,</text>
+<text x="791" y="261" font-size="16" fill="#c5ded5">jornadas longas</text>
+<text x="791" y="289" font-size="16" fill="#c5ded5">e poluição</text>
+<rect x="40" y="410" width="920" height="115" rx="8" fill="#173b41"/><rect x="40" y="410" width="8" height="115" fill="#bf6748"/>
+<text x="68" y="448" font-size="21">Reações e conquistas dos trabalhadores</text>
+<text x="68" y="482" font-size="17" fill="#ffe6cb">Ludismo (quebra de máquinas) · sindicatos · cartismo (direitos políticos)</text><text x="68" y="508" font-size="17" fill="#ffe6cb">leis fabris, como as que limitaram o trabalho infantil nas fábricas</text>
+<text x="40" y="565" font-size="14" fill="#acd0c6">ESQUEMA SIMPLIFICADO · PROCESSOS SE SOBREPUNHAM NO TEMPO</text></g></svg>

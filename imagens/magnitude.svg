@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Energia liberada por magnitude</title><desc id="d">Cada unidade a mais de magnitude libera cerca de 32 vezes mais energia. Gráfico em escala logarítmica.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9">
+<text x="50" y="58" font-size="27">Cada degrau da escala vale muito mais</text>
+<text x="50" y="88" font-size="17" fill="#acd0c6">Energia liberada, comparada a um terremoto de magnitude 5</text>
+<path d="M90 500H950" stroke="#f7f3e9" stroke-width="2"/>
+<g fill="#85b4a5"><rect x="130" y="440" width="100" height="60"/><rect x="290" y="350" width="100" height="150"/><rect x="450" y="260" width="100" height="240"/><rect x="610" y="170" width="100" height="330"/></g><rect x="770" y="105" width="100" height="395" fill="#ef9b61"/>
+<g font-size="26" text-anchor="middle"><text x="180" y="540">5</text><text x="340" y="540">6</text><text x="500" y="540">7</text><text x="660" y="540">8</text><text x="820" y="540">9</text></g>
+<g font-size="22" text-anchor="middle" fill="#fff0b6"><text x="180" y="430">1×</text><text x="340" y="340">32×</text><text x="500" y="250">≈ 1.000×</text><text x="660" y="160">≈ 32.000×</text><text x="820" y="95" fill="#ffd882">≈ 1 milhão×</text></g>
+<g font-size="15" fill="#c5ded5" text-anchor="middle"><text x="500" y="565">Haiti, 2010 (7,0)</text><text x="820" y="565">Japão, 2011 (9,0–9,1)</text></g>
+<text x="90" y="590" font-size="14" fill="#acd0c6">MAGNITUDE · ALTURA DAS BARRAS EM ESCALA LOGARÍTMICA</text></g></svg>

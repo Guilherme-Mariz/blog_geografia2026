@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Ondas sísmicas atravessando a Terra</title><desc id="d">Ondas P atravessam o núcleo; ondas S param no núcleo externo líquido.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9"><defs><radialGradient id="g"><stop stop-color="#ffd882"/><stop offset="1" stop-color="#e67745"/></radialGradient></defs>
+<circle cx="300" cy="320" r="210" fill="#83b5a6"/><circle cx="300" cy="320" r="202" fill="#bf6748"/><circle cx="300" cy="320" r="110" fill="url(#g)"/><circle cx="300" cy="320" r="38" fill="#fff0b6"/>
+<g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#fff0b6"><path d="M300 118V528"/><path d="M300 118L365 235L347 412L400 505"/></g>
+<g stroke="#ffb28a" stroke-dasharray="9 8"><path d="M300 118L254 220"/><path d="M300 118L216 249"/></g></g>
+<g stroke="#102b32" stroke-width="3.5"><path d="M246 212l16 16M262 212l-16 16"/><path d="M208 241l16 16M224 241l-16 16"/></g>
+<circle cx="300" cy="118" r="11" fill="#ffd882" stroke="#102b32" stroke-width="3"/>
+<g font-size="22"><text x="520" y="110">Como as ondas sísmicas revelam o interior</text></g>
+<g stroke-width="4" fill="none"><path d="M520 175H590" stroke="#fff0b6"/><path d="M520 265H590" stroke="#ffb28a" stroke-dasharray="9 8"/></g>
+<g font-size="22"><text x="610" y="182">Ondas P</text><text x="610" y="272">Ondas S</text></g>
+<g font-size="18" fill="#c5ded5"><text x="610" y="208">atravessam sólidos e líquidos;</text><text x="610" y="232">mudam de direção ao passar</text><text x="610" y="256" fill="none"> </text><text x="610" y="298">só atravessam sólidos;</text><text x="610" y="322">param no núcleo externo (✕)</text></g>
+<rect x="520" y="365" width="440" height="110" rx="6" fill="#173b41"/><g font-size="19"><text x="540" y="400">Conclusão dos cientistas:</text></g><g font-size="18" fill="#ffe6cb"><text x="540" y="430">se as ondas S não passam, existe uma</text><text x="540" y="455">camada líquida: o núcleo externo.</text></g>
+<text x="50" y="570" font-size="17" fill="#acd0c6">ESQUEMA SIMPLIFICADO · TRAJETOS FORA DE ESCALA</text><text x="300" y="92" font-size="17" fill="#ffd882" text-anchor="middle">foco do terremoto</text></g></svg>

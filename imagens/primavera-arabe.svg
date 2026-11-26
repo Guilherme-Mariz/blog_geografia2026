@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Marcos da Primavera Árabe</title><desc id="d">Linha do tempo de dezembro de 2010 a dezembro de 2024 com marcos na Tunísia, Egito, Síria, Líbia e Iêmen.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9">
+<text x="40" y="58" font-size="27">Do protesto às transformações</text><text x="40" y="88" font-size="17" fill="#acd0c6">Marcos selecionados da Primavera Árabe e de seus desdobramentos</text>
+<path d="M50 320H950" stroke="#f7f3e9" stroke-width="4" opacity=".6"/>
+<path d="M90 320V255" stroke="#ef9b61" stroke-width="2"/>
+<text x="90" y="165" font-size="18" fill="#ef9b61" text-anchor="middle" font-weight="bold">Dez 2010</text>
+<text x="90" y="192" font-size="15" text-anchor="middle">Protesto de Bouazizi</text><text x="90" y="213" font-size="15" text-anchor="middle">na Tunísia</text>
+<path d="M90 222V255" stroke="#ef9b61" stroke-width="2" opacity="0"/>
+<path d="M90 225V255" stroke="#ef9b61" stroke-width="2"/>
+<circle cx="90" cy="320" r="10" fill="#ef9b61" stroke="#102b32" stroke-width="3"/>
+<path d="M190 320V385" stroke="#85b4a5" stroke-width="2"/>
+<text x="190" y="415" font-size="18" fill="#85b4a5" text-anchor="middle" font-weight="bold">Jan 2011</text>
+<text x="190" y="442" font-size="15" text-anchor="middle">Ben Ali deixa o</text><text x="190" y="463" font-size="15" text-anchor="middle">poder na Tunísia</text>
+<circle cx="190" cy="320" r="10" fill="#85b4a5" stroke="#102b32" stroke-width="3"/>
+<path d="M290 320V255" stroke="#ef9b61" stroke-width="2"/>
+<text x="290" y="165" font-size="18" fill="#ef9b61" text-anchor="middle" font-weight="bold">Fev 2011</text>
+<text x="290" y="192" font-size="15" text-anchor="middle">Mubarak renuncia</text><text x="290" y="213" font-size="15" text-anchor="middle">no Egito</text>
+<path d="M290 222V255" stroke="#ef9b61" stroke-width="2" opacity="0"/>
+<path d="M290 225V255" stroke="#ef9b61" stroke-width="2"/>
+<circle cx="290" cy="320" r="10" fill="#ef9b61" stroke="#102b32" stroke-width="3"/>
+<path d="M390 320V385" stroke="#85b4a5" stroke-width="2"/>
+<text x="390" y="415" font-size="18" fill="#85b4a5" text-anchor="middle" font-weight="bold">Mar 2011</text>
+<text x="390" y="442" font-size="15" text-anchor="middle">Protestos na Síria</text><text x="390" y="463" font-size="15" text-anchor="middle">viram guerra civil</text>
+<circle cx="390" cy="320" r="10" fill="#85b4a5" stroke="#102b32" stroke-width="3"/>
+<path d="M490 320V255" stroke="#ef9b61" stroke-width="2"/>
+<text x="490" y="165" font-size="18" fill="#ef9b61" text-anchor="middle" font-weight="bold">Out 2011</text>
+<text x="490" y="192" font-size="15" text-anchor="middle">Kadafi é morto;</text><text x="490" y="213" font-size="15" text-anchor="middle">fim do regime líbio</text>
+<path d="M490 222V255" stroke="#ef9b61" stroke-width="2" opacity="0"/>
+<path d="M490 225V255" stroke="#ef9b61" stroke-width="2"/>
+<circle cx="490" cy="320" r="10" fill="#ef9b61" stroke="#102b32" stroke-width="3"/>
+<path d="M590 320V385" stroke="#85b4a5" stroke-width="2"/>
+<text x="590" y="415" font-size="18" fill="#85b4a5" text-anchor="middle" font-weight="bold">2012</text>
+<text x="590" y="442" font-size="15" text-anchor="middle">Saleh deixa o</text><text x="590" y="463" font-size="15" text-anchor="middle">poder no Iêmen</text>
+<circle cx="590" cy="320" r="10" fill="#85b4a5" stroke="#102b32" stroke-width="3"/>
+<path d="M690 320V255" stroke="#ef9b61" stroke-width="2"/>
+<text x="690" y="165" font-size="18" fill="#ef9b61" text-anchor="middle" font-weight="bold">Jul 2013</text>
+<text x="690" y="192" font-size="15" text-anchor="middle">Militares depõem</text><text x="690" y="213" font-size="15" text-anchor="middle">Morsi no Egito</text>
+<path d="M690 222V255" stroke="#ef9b61" stroke-width="2" opacity="0"/>
+<path d="M690 225V255" stroke="#ef9b61" stroke-width="2"/>
+<circle cx="690" cy="320" r="10" fill="#ef9b61" stroke="#102b32" stroke-width="3"/>
+<path d="M790 320V385" stroke="#85b4a5" stroke-width="2"/>
+<text x="790" y="415" font-size="18" fill="#85b4a5" text-anchor="middle" font-weight="bold">Jul 2021</text>
+<text x="790" y="442" font-size="15" text-anchor="middle">Saied assume poderes</text><text x="790" y="463" font-size="15" text-anchor="middle">excepcionais na Tunísia</text>
+<circle cx="790" cy="320" r="10" fill="#85b4a5" stroke="#102b32" stroke-width="3"/>
+<path d="M890 320V255" stroke="#ef9b61" stroke-width="2"/>
+<text x="890" y="165" font-size="18" fill="#ef9b61" text-anchor="middle" font-weight="bold">Dez 2024</text>
+<text x="890" y="192" font-size="15" text-anchor="middle">Assad é derrubado</text><text x="890" y="213" font-size="15" text-anchor="middle">na Síria</text>
+<path d="M890 222V255" stroke="#ef9b61" stroke-width="2" opacity="0"/>
+<path d="M890 225V255" stroke="#ef9b61" stroke-width="2"/>
+<circle cx="890" cy="320" r="10" fill="#ef9b61" stroke="#102b32" stroke-width="3"/>
+<text x="40" y="565" font-size="14" fill="#acd0c6">LINHA DO TEMPO ILUSTRATIVA · INTERVALOS ENTRE OS MARCOS FORA DE ESCALA</text></g></svg>

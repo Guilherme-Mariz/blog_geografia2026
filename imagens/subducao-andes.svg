@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Subducção da placa de Nazca sob a América do Sul</title><desc id="d">Corte esquemático: a placa oceânica mergulha sob a continental, formando fossa, Andes, vulcões e focos de terremotos cada vez mais profundos.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9">
+<text x="50" y="58" font-size="27">Subducção: Nazca sob a América do Sul</text>
+<rect x="0" y="232" width="1000" height="368" fill="#bf6748"/>
+<rect x="0" y="150" width="300" height="82" fill="#1d5560"/>
+<path d="M300 232L380 218L470 205L540 190L580 150L640 100L700 150L760 112L830 160L1000 188V300H330Z" fill="#83b5a6"/>
+<path d="M0 252L270 255Q300 258 330 280L780 560" fill="none" stroke="#6a8f94" stroke-width="44" stroke-linejoin="round"/>
+<g fill="none" stroke="#ef9b61" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 14" opacity=".95"><path d="M545 395C560 300 620 220 640 128"/><path d="M565 410C645 330 740 235 760 135"/></g>
+<g fill="#ef9b61"><path d="M640 100l-14 24h28z"/><path d="M760 112l-14 24h28z"/></g>
+<g fill="#ffd882" stroke="#102b32" stroke-width="2.5"><circle cx="300" cy="258" r="7"/><circle cx="360" cy="299" r="7"/><circle cx="450" cy="355" r="7"/><circle cx="540" cy="411" r="7"/><circle cx="630" cy="467" r="7"/></g>
+<path d="M170 130L285 240" stroke="#f7f3e9" stroke-width="2" fill="none"/>
+<path d="M700 70L650 100" stroke="#f7f3e9" stroke-width="2" fill="none"/>
+<g font-size="20"><text x="30" y="200">Oceano Pacífico</text><text x="715" y="66">Cordilheira dos Andes</text></g>
+<g font-size="17" fill="#ffe6cb"><text x="60" y="122">Fossa Peru-Chile</text><text x="790" y="108">vulcões</text></g>
+<g font-size="19" fill="#102b32"><text x="790" y="244">Placa Sul-Americana</text><text x="790" y="267" font-size="15">continental, menos densa</text></g>
+<g font-size="19" fill="#ffe6cb"><text x="40" y="350">Placa de Nazca</text><text x="40" y="374" font-size="15">oceânica, mais densa</text><text x="40" y="398" font-size="15">mergulha sob a outra placa</text></g>
+<g font-size="17" fill="#fff0b6"><text x="690" y="425">focos de terremotos</text><text x="690" y="448" font-size="15">ficam mais fundos para o leste</text></g>
+<text x="860" y="520" font-size="17" fill="#ffe6cb">manto</text>
+<text x="50" y="582" font-size="15" fill="#acd0c6">CORTE ESQUEMÁTICO · ALTURAS E PROFUNDIDADES FORA DE ESCALA</text></g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t d"><title id="t">Da Pangeia aos continentes atuais</title><desc id="d">Três etapas esquemáticas: Pangeia, separação em Laurásia e Gondwana, e continentes atuais.</desc><rect width="1000" height="600" fill="#102b32"/><g font-family="Arial,sans-serif" fill="#f7f3e9">
+<text x="50" y="62" font-size="27">Como o mapa-múndi mudou</text>
+<g><rect x="40" y="110" width="290" height="320" rx="8" fill="#173b41"/><rect x="355" y="110" width="290" height="320" rx="8" fill="#173b41"/><rect x="670" y="110" width="290" height="320" rx="8" fill="#173b41"/></g>
+<g font-size="21" fill="#fff0b6"><text x="58" y="145">Há ~250 milhões de anos</text><text x="373" y="145">Há ~150 milhões de anos</text><text x="688" y="145">Hoje</text></g>
+<g fill="#85b4a5">
+<path d="M80 270C70 225 110 195 155 205C190 180 245 195 260 235C298 252 292 312 252 330C262 372 212 392 172 372C122 392 82 352 92 312C72 302 72 285 80 270Z"/>
+<path d="M395 205C410 178 470 172 520 190C560 188 600 200 612 225C590 250 540 245 505 255C460 252 420 248 398 232Z"/>
+<path d="M410 300C450 282 500 290 540 305C585 300 612 325 600 360C585 395 545 410 510 402C470 415 430 395 420 360C400 345 398 315 410 300Z"/>
+<path d="M692 205C700 180 735 172 765 185C778 205 770 235 750 250C735 270 715 262 705 240C695 232 688 218 692 205Z"/>
+<path d="M742 292C765 282 785 292 790 318C792 345 778 375 762 395C745 380 735 350 738 325C736 310 735 298 742 292Z"/>
+<path d="M800 195C840 172 900 178 935 205C945 232 920 250 895 252C905 275 880 292 860 280C845 262 830 255 812 245C795 225 792 208 800 195Z"/>
+<path d="M815 300C845 290 880 300 888 335C885 365 862 385 842 372C822 355 805 322 815 300Z"/>
+<path d="M880 375C905 365 935 372 940 392C925 410 895 412 875 400Z"/>
+</g>
+<g fill="#f7f3e9" font-size="20" text-anchor="middle"><text x="185" y="295" fill="#102b32" font-weight="bold" font-size="24">PANGEIA</text><text x="505" y="222" fill="#102b32">Laurásia</text><text x="505" y="357" fill="#102b32">Gondwana</text></g>
+<g font-size="16" fill="#c5ded5" text-anchor="middle"><text x="185" y="418">oceano Pantalassa ao redor</text><text x="500" y="278" fill="#acd0c6">Mar de Tétis</text><text x="500" y="418">oceano Atlântico começa a se abrir</text><text x="822" y="418">continentes ainda se afastam</text></g>
+<g font-size="15" fill="#102b32" text-anchor="middle"><text x="731" y="345" fill="#c5ded5" font-size="14" text-anchor="end">Am. do Sul</text><text x="850" y="338">África</text><text x="865" y="227">Eurásia</text><text x="730" y="215" font-size="13">Am. Norte</text></g>
+<g font-size="19" fill="#ffe6cb"><text x="50" y="480">Evidências usadas por Wegener</text></g>
+<g font-size="17" fill="#c5ded5"><text x="50" y="510">• encaixe entre as costas da África e da América do Sul</text><text x="50" y="536">• fósseis iguais em continentes hoje separados por oceanos</text><text x="540" y="510">• rochas e cadeias de montanhas que se continuam</text><text x="540" y="536">• marcas de antigas geleiras em regiões hoje quentes</text></g>
+<text x="50" y="583" font-size="14" fill="#acd0c6">FORMAS SIMPLIFICADAS · REPRESENTAÇÃO ESQUEMÁTICA</text></g></svg>
